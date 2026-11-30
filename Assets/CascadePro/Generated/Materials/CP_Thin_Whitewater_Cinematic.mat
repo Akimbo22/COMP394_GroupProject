@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CP_Thin_Whitewater_Cinematic
+  m_Shader: {fileID: 4800000, guid: 1bfec1adbdb97f6b8432565b3b43163f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BreakTex:
+        m_Texture: {fileID: 2800000, guid: 2ff3d300985802709297ab7f8d55e434, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlowTex:
+        m_Texture: {fileID: 2800000, guid: 54a47c4fd39c90f514a895f0eaae72c1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalTex:
+        m_Texture: {fileID: 2800000, guid: 72d6af16dc76969c8e3585a7287361ad, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _EdgeFade: 0.8
+    - _FlowSpeed: 2.89
+    - _FoamIntensity: 1.6
+    - _Gloss: 1.52
+    - _ImpactFoam: 1.22
+    - _Opacity: 0.52
+    - _Phase: 2.47
+    - _UVScaleX: 2.2
+    - _UVScaleY: 7.5
+    - _WaveHeight: 0.076
+    m_Colors:
+    - _FoamColor: {r: 0.84, g: 0.89, b: 0.86, a: 1}
+    - _TranslucentColor: {r: 0.66, g: 0.72, b: 0.67, a: 1}
+    - _WaterColor: {r: 0.25, g: 0.3, b: 0.29, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

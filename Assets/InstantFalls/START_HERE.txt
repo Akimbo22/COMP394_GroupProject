@@ -1,0 +1,44 @@
+INSTANT FALLS — ONE-CLICK ANIMATED WATERFALL (UNITY 6)
+==================================================
+The NEW kit does NOT need Blender, OBJ models, FBX import, or hand-created materials.
+It builds native Unity Mesh assets, a reusable prefab, a falling-water shader and mist effects.
+
+EASIEST INSTALL (USE THE .UNITYPACKAGE FILE)
+1. If the previous CrystalCascade kit created Console C# errors, BACK IT UP and remove its Assets/CrystalCascade folder from your Unity project first. Fix any unrelated red compiler errors before continuing.
+2. Open your Unity 6 project (Built-in Render Pipeline or URP).
+3. Top menu: Assets > Import Package > Custom Package.
+4. Choose InstantFalls_OneClick_Unity6.unitypackage; click Import with everything checked.
+5. Wait for Unity to finish importing/compiling (Console should have no red script errors).
+6. Top menu: Tools > Instant Falls > CREATE WATERFALL IN SCENE.
+7. It appears in your active scene at position (0,0,0), selected and framed in Scene view. Press F to frame it if needed. Move the whole root GameObject against your cliff.
+8. Press PLAY. Water scrolls and glitters; spray and mist animate.
+9. Save your Scene (Ctrl+S).
+
+WHERE IS THE PREFAB?
+Assets/InstantFalls/Generated/InstantFalls_Animated_Waterfall.prefab
+After the first build, drag this prefab into any other scene. Subsequent scenes do not need to use the menu.
+
+SIZE/ORIENTATION
+- Waterfall approx 6.2 Unity units tall, 4.5 units wide, facing +Z.
+- Rock group can be disabled in the Hierarchy: 03_Optional_Cliff_Rocks
+- Mist can be disabled: 04_Animated_Mist_And_Spray
+- The plunge pool extends forward approximately 4.2 units.
+- If you see nothing, select the waterfall's root in Hierarchy and press F in Scene view. Check that (0,0,0) isn't buried in terrain.
+
+CUSTOMIZATION
+- Adjust material tints, speed, opacity, foam and tiling under Assets/InstantFalls/Generated/Materials.
+- The parent GameObject can be moved/rotated/scaled like any other Unity object.
+- No runtime scripts are needed: animations use shader _Time and built-in Unity ParticleSystems.
+
+TROUBLESHOOTING
+- No Tools > Instant Falls menu? There are C# compile errors somewhere in your project. Open Window > General > Console, fix red errors, then retry. Previous CrystalCascade scripts may be part of the problem.
+- Materials are magenta/pink? Your project may be using HDRP (not included) or a shader failed to compile. Open Console and send the first shader error.
+- Rocks but no water? Check Console for the FlowingWater shader; inspect the Generated/Materials/Water_Core material.
+- Water doesn't move in Scene view? Press Play. The effect is animated in Game/Play mode.
+- Menus do not appear after import? Try Assets > Refresh and verify Assets/InstantFalls/Editor/InstantFallsBuilder.cs exists.
+- If Unity refuses the .unitypackage, use the alternate InstantFalls_OneClick_Unity6_Folder.zip: unzip and copy its Assets/InstantFalls folder into your Unity Assets folder. Then run Tools > Instant Falls.
+
+SUPPORTED
+- Intended for Unity 6 Built-in or Universal Render Pipeline (URP), desktop/mobile.
+- HDRP would need a different shader; this kit does not claim HDRP support.
+- This kit was structurally validated but Unity Editor is not installed in the creation environment. It has NOT been run through Unity's C# or shader compiler. If anything fails, please send the first Console red error rather than guessing.
