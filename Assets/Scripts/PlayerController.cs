@@ -37,6 +37,11 @@ public class HeroController : MonoBehaviour
     [SerializeField] private float attack2Duration = 1.0f;
     [SerializeField] private float hitStunDuration = 0.5f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip jumpSfx;
+    [SerializeField] private AudioClip[] hurtSounds;
+
     [Header("Debug")]
     [SerializeField] private bool enableDebugKeys = true;
 
@@ -259,6 +264,9 @@ public class HeroController : MonoBehaviour
     // JUMP
     private void StartJump()
     {
+        sfxSource.clip = jumpSfx;
+        sfxSource.Play();
+
         verticalVelocity =
             Mathf.Sqrt(jumpHeight * -2f * gravity);
 
@@ -331,8 +339,11 @@ public class HeroController : MonoBehaviour
     // DAMAGE - CONNECTED TO PLAYER HEALTH
     public void TakeDamage(int amount)
     {
+
         if (playerHealth != null)
+        {
             playerHealth.TakeDamage(amount);
+        }
     }
 
     // INSTANT DEATH
@@ -351,6 +362,10 @@ public class HeroController : MonoBehaviour
         rollTimer = 0f;
         attackTimer = 0f;
         stunTimer = hitStunDuration;
+
+        int hurtSound = Random.Range(0, 2);
+        sfxSource.clip = hurtSounds[hurtSound];
+        sfxSource.Play();
 
         ResetActionTriggers();
 
