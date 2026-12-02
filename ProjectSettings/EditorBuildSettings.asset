@@ -9,7 +9,13 @@ EditorBuildSettings:
     path: Assets/Scenes/Title.unity
     guid: 13fd1a426f8586d49aa4c60b81e50789
   - enabled: 1
+    path: Assets/Scenes/Intro.unity
+    guid: 98dbca090269a0f48b2c5cb658eef644
+  - enabled: 1
     path: Assets/Scenes/MedievalFantasyLevelv17.unity
     guid: 89d48a5039660e849b0576550d1cf76d
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 55c9d163a18d7734fba33a3dfa7fed68
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

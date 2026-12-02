@@ -3,6 +3,7 @@ using UnityEngine;
 
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 #endif
 
 [RequireComponent(typeof(CharacterController))]
@@ -393,6 +394,10 @@ public class HeroController : MonoBehaviour
             animator.SetBool(IsDeadHash, true);
             animator.SetTrigger(DieHash);
         }
+
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
+        SceneManager.LoadScene("GameOver");
     }
 
     private void ResetActionTriggers()
