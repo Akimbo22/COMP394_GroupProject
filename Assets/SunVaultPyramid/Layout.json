@@ -1,0 +1,847 @@
+{
+  "meshes": [
+    {
+      "name": "Antechamber__Floor",
+      "zone": "Antechamber",
+      "mat": "Floor",
+      "vertices": 3300
+    },
+    {
+      "name": "Antechamber__Gold",
+      "zone": "Antechamber",
+      "mat": "Gold",
+      "vertices": 264
+    },
+    {
+      "name": "Antechamber__Granite",
+      "zone": "Antechamber",
+      "mat": "Granite",
+      "vertices": 396
+    },
+    {
+      "name": "Antechamber__LimestoneA",
+      "zone": "Antechamber",
+      "mat": "LimestoneA",
+      "vertices": 2376
+    },
+    {
+      "name": "Antechamber__LimestoneB",
+      "zone": "Antechamber",
+      "mat": "LimestoneB",
+      "vertices": 3300
+    },
+    {
+      "name": "Antechamber__Sandstone",
+      "zone": "Antechamber",
+      "mat": "Sandstone",
+      "vertices": 2772
+    },
+    {
+      "name": "Antechamber_Props__Gold",
+      "zone": "Antechamber_Props",
+      "mat": "Gold",
+      "vertices": 720
+    },
+    {
+      "name": "Antechamber_Props__Lapis",
+      "zone": "Antechamber_Props",
+      "mat": "Lapis",
+      "vertices": 288
+    },
+    {
+      "name": "Antechamber_Props__Pottery",
+      "zone": "Antechamber_Props",
+      "mat": "Pottery",
+      "vertices": 1728
+    },
+    {
+      "name": "Burial_Chamber__Casing",
+      "zone": "Burial_Chamber",
+      "mat": "Casing",
+      "vertices": 1104
+    },
+    {
+      "name": "Burial_Chamber__Floor",
+      "zone": "Burial_Chamber",
+      "mat": "Floor",
+      "vertices": 10692
+    },
+    {
+      "name": "Burial_Chamber__Gold",
+      "zone": "Burial_Chamber",
+      "mat": "Gold",
+      "vertices": 1824
+    },
+    {
+      "name": "Burial_Chamber__Granite",
+      "zone": "Burial_Chamber",
+      "mat": "Granite",
+      "vertices": 1452
+    },
+    {
+      "name": "Burial_Chamber__Lapis",
+      "zone": "Burial_Chamber",
+      "mat": "Lapis",
+      "vertices": 1164
+    },
+    {
+      "name": "Burial_Chamber__LimestoneA",
+      "zone": "Burial_Chamber",
+      "mat": "LimestoneA",
+      "vertices": 8184
+    },
+    {
+      "name": "Burial_Chamber__LimestoneB",
+      "zone": "Burial_Chamber",
+      "mat": "LimestoneB",
+      "vertices": 9372
+    },
+    {
+      "name": "Burial_Chamber__Mural",
+      "zone": "Burial_Chamber",
+      "mat": "Mural",
+      "vertices": 42
+    },
+    {
+      "name": "Burial_Chamber__Sandstone",
+      "zone": "Burial_Chamber",
+      "mat": "Sandstone",
+      "vertices": 9708
+    },
+    {
+      "name": "Burial_Props__BlackStone",
+      "zone": "Burial_Props",
+      "mat": "BlackStone",
+      "vertices": 264
+    },
+    {
+      "name": "Burial_Props__Gold",
+      "zone": "Burial_Props",
+      "mat": "Gold",
+      "vertices": 2952
+    },
+    {
+      "name": "Burial_Props__Lapis",
+      "zone": "Burial_Props",
+      "mat": "Lapis",
+      "vertices": 864
+    },
+    {
+      "name": "Burial_Props__Pottery",
+      "zone": "Burial_Props",
+      "mat": "Pottery",
+      "vertices": 5184
+    },
+    {
+      "name": "Entrance__Casing",
+      "zone": "Entrance",
+      "mat": "Casing",
+      "vertices": 1716
+    },
+    {
+      "name": "Entrance__Floor",
+      "zone": "Entrance",
+      "mat": "Floor",
+      "vertices": 3696
+    },
+    {
+      "name": "Entrance__Granite",
+      "zone": "Entrance",
+      "mat": "Granite",
+      "vertices": 264
+    },
+    {
+      "name": "Exterior__Casing",
+      "zone": "Exterior",
+      "mat": "Casing",
+      "vertices": 7014
+    },
+    {
+      "name": "Exterior__LimestoneA",
+      "zone": "Exterior",
+      "mat": "LimestoneA",
+      "vertices": 120384
+    },
+    {
+      "name": "Exterior__LimestoneB",
+      "zone": "Exterior",
+      "mat": "LimestoneB",
+      "vertices": 41844
+    },
+    {
+      "name": "Exterior__LimestoneC",
+      "zone": "Exterior",
+      "mat": "LimestoneC",
+      "vertices": 58080
+    },
+    {
+      "name": "Foundation__Sandstone",
+      "zone": "Foundation",
+      "mat": "Sandstone",
+      "vertices": 132
+    },
+    {
+      "name": "Passage__Floor",
+      "zone": "Passage",
+      "mat": "Floor",
+      "vertices": 4752
+    },
+    {
+      "name": "Passage__Gold",
+      "zone": "Passage",
+      "mat": "Gold",
+      "vertices": 264
+    },
+    {
+      "name": "Passage__Granite",
+      "zone": "Passage",
+      "mat": "Granite",
+      "vertices": 396
+    },
+    {
+      "name": "Passage__LimestoneA",
+      "zone": "Passage",
+      "mat": "LimestoneA",
+      "vertices": 4356
+    },
+    {
+      "name": "Passage__LimestoneB",
+      "zone": "Passage",
+      "mat": "LimestoneB",
+      "vertices": 6072
+    },
+    {
+      "name": "Passage__Mural",
+      "zone": "Passage",
+      "mat": "Mural",
+      "vertices": 24
+    },
+    {
+      "name": "Passage__Sandstone",
+      "zone": "Passage",
+      "mat": "Sandstone",
+      "vertices": 3564
+    },
+    {
+      "name": "Sarcophagus__Casing",
+      "zone": "Sarcophagus",
+      "mat": "Casing",
+      "vertices": 132
+    },
+    {
+      "name": "Sarcophagus__Gold",
+      "zone": "Sarcophagus",
+      "mat": "Gold",
+      "vertices": 1692
+    },
+    {
+      "name": "Sarcophagus__Granite",
+      "zone": "Sarcophagus",
+      "mat": "Granite",
+      "vertices": 264
+    },
+    {
+      "name": "Sarcophagus__Lapis",
+      "zone": "Sarcophagus",
+      "mat": "Lapis",
+      "vertices": 3564
+    },
+    {
+      "name": "Torch_Fixtures__BlackStone",
+      "zone": "Torch_Fixtures",
+      "mat": "BlackStone",
+      "vertices": 1188
+    },
+    {
+      "name": "Torch_Fixtures__Ember",
+      "zone": "Torch_Fixtures",
+      "mat": "Ember",
+      "vertices": 1620
+    },
+    {
+      "name": "Torch_Fixtures__Gold",
+      "zone": "Torch_Fixtures",
+      "mat": "Gold",
+      "vertices": 2592
+    }
+  ],
+  "collisions": [
+    {
+      "name": "Foundation",
+      "c": [
+        0,
+        -0.43,
+        0
+      ],
+      "s": [
+        46,
+        0.85,
+        46
+      ]
+    },
+    {
+      "name": "Portal lintel",
+      "c": [
+        0,
+        4.02,
+        -22.05
+      ],
+      "s": [
+        3.45,
+        0.78,
+        1.55
+      ]
+    },
+    {
+      "name": "Portal jamb",
+      "c": [
+        -2.24,
+        2.15,
+        -22.08
+      ],
+      "s": [
+        1.05,
+        4.3,
+        1.65
+      ]
+    },
+    {
+      "name": "Portal jamb",
+      "c": [
+        2.24,
+        2.15,
+        -22.08
+      ],
+      "s": [
+        1.05,
+        4.3,
+        1.65
+      ]
+    },
+    {
+      "name": "Approach",
+      "c": [
+        0,
+        -0.12,
+        -26
+      ],
+      "s": [
+        4.6,
+        0.24,
+        9.1
+      ]
+    },
+    {
+      "name": "Passage floor",
+      "c": [
+        0.0,
+        0.075,
+        -13.5
+      ],
+      "s": [
+        3.35,
+        0.15,
+        17
+      ]
+    },
+    {
+      "name": "Passage wall",
+      "c": [
+        -1.995,
+        1.875,
+        -13.5
+      ],
+      "s": [
+        0.65,
+        3.45,
+        17
+      ]
+    },
+    {
+      "name": "Passage wall",
+      "c": [
+        1.995,
+        1.875,
+        -13.5
+      ],
+      "s": [
+        0.65,
+        3.45,
+        17
+      ]
+    },
+    {
+      "name": "Passage ceiling",
+      "c": [
+        0.0,
+        3.92,
+        -13.5
+      ],
+      "s": [
+        4.65,
+        0.64,
+        17
+      ]
+    },
+    {
+      "name": "Antechamber floor",
+      "c": [
+        0.0,
+        0.075,
+        -2.0
+      ],
+      "s": [
+        6.1,
+        0.15,
+        6
+      ]
+    },
+    {
+      "name": "Antechamber wall",
+      "c": [
+        -3.3699999999999997,
+        2.25,
+        -2.0
+      ],
+      "s": [
+        0.65,
+        4.2,
+        6
+      ]
+    },
+    {
+      "name": "Antechamber wall",
+      "c": [
+        3.3699999999999997,
+        2.25,
+        -2.0
+      ],
+      "s": [
+        0.65,
+        4.2,
+        6
+      ]
+    },
+    {
+      "name": "Antechamber ceiling",
+      "c": [
+        0.0,
+        4.670000000000001,
+        -2.0
+      ],
+      "s": [
+        7.3999999999999995,
+        0.64,
+        6
+      ]
+    },
+    {
+      "name": "Burial_Chamber floor",
+      "c": [
+        0.0,
+        0.075,
+        7.0
+      ],
+      "s": [
+        10.6,
+        0.15,
+        12
+      ]
+    },
+    {
+      "name": "Burial_Chamber wall",
+      "c": [
+        -5.62,
+        2.8249999999999997,
+        7.0
+      ],
+      "s": [
+        0.65,
+        5.35,
+        12
+      ]
+    },
+    {
+      "name": "Burial_Chamber wall",
+      "c": [
+        5.62,
+        2.8249999999999997,
+        7.0
+      ],
+      "s": [
+        0.65,
+        5.35,
+        12
+      ]
+    },
+    {
+      "name": "Burial_Chamber ceiling",
+      "c": [
+        0.0,
+        5.82,
+        7.0
+      ],
+      "s": [
+        11.9,
+        0.64,
+        12
+      ]
+    },
+    {
+      "name": "Antechamber wall",
+      "c": [
+        -2.6875,
+        2.25,
+        -4.68
+      ],
+      "s": [
+        2.0249999999999995,
+        4.2,
+        0.65
+      ]
+    },
+    {
+      "name": "Antechamber wall",
+      "c": [
+        2.6875,
+        2.25,
+        -4.68
+      ],
+      "s": [
+        2.0249999999999995,
+        4.2,
+        0.65
+      ]
+    },
+    {
+      "name": "Burial_Chamber wall",
+      "c": [
+        -4.5,
+        2.8249999999999997,
+        1.32
+      ],
+      "s": [
+        2.9000000000000004,
+        5.35,
+        0.65
+      ]
+    },
+    {
+      "name": "Burial_Chamber wall",
+      "c": [
+        4.5,
+        2.8249999999999997,
+        1.32
+      ],
+      "s": [
+        2.9000000000000004,
+        5.35,
+        0.65
+      ]
+    },
+    {
+      "name": "Burial_Chamber wall",
+      "c": [
+        0.0,
+        2.8249999999999997,
+        13.32
+      ],
+      "s": [
+        11.9,
+        5.35,
+        0.65
+      ]
+    },
+    {
+      "name": "Column",
+      "c": [
+        -3.65,
+        2.65,
+        3.0
+      ],
+      "s": [
+        1.1,
+        5.0,
+        1.1
+      ]
+    },
+    {
+      "name": "Column",
+      "c": [
+        -3.65,
+        2.65,
+        10.5
+      ],
+      "s": [
+        1.1,
+        5.0,
+        1.1
+      ]
+    },
+    {
+      "name": "Column",
+      "c": [
+        3.65,
+        2.65,
+        3.0
+      ],
+      "s": [
+        1.1,
+        5.0,
+        1.1
+      ]
+    },
+    {
+      "name": "Column",
+      "c": [
+        3.65,
+        2.65,
+        10.5
+      ],
+      "s": [
+        1.1,
+        5.0,
+        1.1
+      ]
+    },
+    {
+      "name": "Sarcophagus plinth",
+      "c": [
+        0,
+        0.34,
+        9.35
+      ],
+      "s": [
+        3.55,
+        0.37,
+        4.65
+      ]
+    },
+    {
+      "name": "Sarcophagus",
+      "c": [
+        0,
+        1.02,
+        9.35
+      ],
+      "s": [
+        1.94,
+        0.9,
+        3.18
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        -2.0,
+        0.51,
+        11.5
+      ],
+      "s": [
+        0.54,
+        0.756,
+        0.54
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        -2.7,
+        0.6,
+        11.6
+      ],
+      "s": [
+        0.675,
+        0.9450000000000001,
+        0.675
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        -2.5,
+        0.43499999999999994,
+        8.1
+      ],
+      "s": [
+        0.4275,
+        0.5984999999999999,
+        0.4275
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        2.65,
+        0.58,
+        11.2
+      ],
+      "s": [
+        0.645,
+        0.903,
+        0.645
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        2.5,
+        0.45999999999999996,
+        8.3
+      ],
+      "s": [
+        0.46499999999999997,
+        0.651,
+        0.46499999999999997
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        1.9,
+        0.475,
+        11.65
+      ],
+      "s": [
+        0.48750000000000004,
+        0.6825000000000001,
+        0.48750000000000004
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        -2.3,
+        0.51,
+        -2.8
+      ],
+      "s": [
+        0.54,
+        0.756,
+        0.54
+      ]
+    },
+    {
+      "name": "Vessel",
+      "c": [
+        2.3,
+        0.54,
+        -2.5
+      ],
+      "s": [
+        0.585,
+        0.8190000000000001,
+        0.585
+      ]
+    },
+    {
+      "name": "Offering chest",
+      "c": [
+        -2.5,
+        0.51,
+        5.2
+      ],
+      "s": [
+        1.21,
+        0.72,
+        0.78
+      ]
+    },
+    {
+      "name": "Offering chest",
+      "c": [
+        2.5,
+        0.51,
+        5.2
+      ],
+      "s": [
+        1.21,
+        0.72,
+        0.78
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "c": [
+        -1.08,
+        2.7,
+        -18
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        1.08,
+        2.7,
+        -12
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        -1.08,
+        2.7,
+        -6.8
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        -2.46,
+        3.1500000000000004,
+        -2.1
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        2.46,
+        3.1500000000000004,
+        -2.1
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        -4.6499999999999995,
+        3.6500000000000004,
+        4.7
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        4.6499999999999995,
+        3.6500000000000004,
+        4.7
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        -4.6499999999999995,
+        3.6500000000000004,
+        10.1
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    },
+    {
+      "c": [
+        4.6499999999999995,
+        3.6500000000000004,
+        10.1
+      ],
+      "range": 8.5,
+      "intensity": 2.2
+    }
+  ]
+}
