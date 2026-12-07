@@ -62,6 +62,6 @@ public class PauseScreenController : MonoBehaviour
     {
         sfxSource.clip = buttonPress;
         sfxSource.Play();
-        SceneManager.LoadScene("Title");
+        SceneManager.LoadScene(0);
     }
 }

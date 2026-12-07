@@ -1,0 +1,2512 @@
+{
+  "meshes": [
+    {
+      "name": "Sphinx_Broad_Collar__Gold",
+      "zone": "Sphinx_Broad_Collar",
+      "mat": "Gold",
+      "model": "Sphinx",
+      "vertices": 6643,
+      "indices": 34176
+    },
+    {
+      "name": "Sphinx_Broad_Collar__Lapis",
+      "zone": "Sphinx_Broad_Collar",
+      "mat": "Lapis",
+      "model": "Sphinx",
+      "vertices": 780,
+      "indices": 3840
+    },
+    {
+      "name": "Sphinx_Broad_Collar__Ochre",
+      "zone": "Sphinx_Broad_Collar",
+      "mat": "Ochre",
+      "model": "Sphinx",
+      "vertices": 390,
+      "indices": 1920
+    },
+    {
+      "name": "Sphinx_Broad_Collar__Turquoise",
+      "zone": "Sphinx_Broad_Collar",
+      "mat": "Turquoise",
+      "model": "Sphinx",
+      "vertices": 390,
+      "indices": 1920
+    },
+    {
+      "name": "Sphinx_Claw_Detail__LimestoneB",
+      "zone": "Sphinx_Claw_Detail",
+      "mat": "LimestoneB",
+      "model": "Sphinx",
+      "vertices": 216,
+      "indices": 576
+    },
+    {
+      "name": "Sphinx_Eyes__Ivory",
+      "zone": "Sphinx_Eyes",
+      "mat": "Ivory",
+      "model": "Sphinx",
+      "vertices": 1554,
+      "indices": 8424
+    },
+    {
+      "name": "Sphinx_Eyes__LimestoneB",
+      "zone": "Sphinx_Eyes",
+      "mat": "LimestoneB",
+      "model": "Sphinx",
+      "vertices": 2986,
+      "indices": 14160
+    },
+    {
+      "name": "Sphinx_Face_Detail__LimestoneB",
+      "zone": "Sphinx_Face_Detail",
+      "mat": "LimestoneB",
+      "model": "Sphinx",
+      "vertices": 1480,
+      "indices": 5448
+    },
+    {
+      "name": "Sphinx_Nemes_Crown__Gold",
+      "zone": "Sphinx_Nemes_Crown",
+      "mat": "Gold",
+      "model": "Sphinx",
+      "vertices": 4753,
+      "indices": 24192
+    },
+    {
+      "name": "Sphinx_Nemes_Crown__Lapis",
+      "zone": "Sphinx_Nemes_Crown",
+      "mat": "Lapis",
+      "model": "Sphinx",
+      "vertices": 2716,
+      "indices": 13824
+    },
+    {
+      "name": "Sphinx_Nemes_Crown__LimestoneC",
+      "zone": "Sphinx_Nemes_Crown",
+      "mat": "LimestoneC",
+      "model": "Sphinx",
+      "vertices": 2037,
+      "indices": 10368
+    },
+    {
+      "name": "Sphinx_Nemes_Lappets__Gold",
+      "zone": "Sphinx_Nemes_Lappets",
+      "mat": "Gold",
+      "model": "Sphinx",
+      "vertices": 2400,
+      "indices": 12096
+    },
+    {
+      "name": "Sphinx_Nemes_Lappets__Lapis",
+      "zone": "Sphinx_Nemes_Lappets",
+      "mat": "Lapis",
+      "model": "Sphinx",
+      "vertices": 2400,
+      "indices": 12096
+    },
+    {
+      "name": "Sphinx_Nemes_Lappets__LimestoneC",
+      "zone": "Sphinx_Nemes_Lappets",
+      "mat": "LimestoneC",
+      "model": "Sphinx",
+      "vertices": 492,
+      "indices": 1920
+    },
+    {
+      "name": "Sphinx_Nemes_Lappets__Turquoise",
+      "zone": "Sphinx_Nemes_Lappets",
+      "mat": "Turquoise",
+      "model": "Sphinx",
+      "vertices": 800,
+      "indices": 4032
+    },
+    {
+      "name": "Sphinx_Plinth__Gold",
+      "zone": "Sphinx_Plinth",
+      "mat": "Gold",
+      "model": "Sphinx",
+      "vertices": 6912,
+      "indices": 9504
+    },
+    {
+      "name": "Sphinx_Plinth__Lapis",
+      "zone": "Sphinx_Plinth",
+      "mat": "Lapis",
+      "model": "Sphinx",
+      "vertices": 2400,
+      "indices": 3300
+    },
+    {
+      "name": "Sphinx_Plinth__Ochre",
+      "zone": "Sphinx_Plinth",
+      "mat": "Ochre",
+      "model": "Sphinx",
+      "vertices": 2208,
+      "indices": 3036
+    },
+    {
+      "name": "Sphinx_Plinth__Sandstone",
+      "zone": "Sphinx_Plinth",
+      "mat": "Sandstone",
+      "model": "Sphinx",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Sphinx_Plinth__Turquoise",
+      "zone": "Sphinx_Plinth",
+      "mat": "Turquoise",
+      "model": "Sphinx",
+      "vertices": 2304,
+      "indices": 3168
+    },
+    {
+      "name": "Sphinx_Royal_Ornaments__Gold",
+      "zone": "Sphinx_Royal_Ornaments",
+      "mat": "Gold",
+      "model": "Sphinx",
+      "vertices": 4847,
+      "indices": 15780
+    },
+    {
+      "name": "Sphinx_Royal_Ornaments__Lapis",
+      "zone": "Sphinx_Royal_Ornaments",
+      "mat": "Lapis",
+      "model": "Sphinx",
+      "vertices": 325,
+      "indices": 1728
+    },
+    {
+      "name": "Sphinx_Royal_Ornaments__Turquoise",
+      "zone": "Sphinx_Royal_Ornaments",
+      "mat": "Turquoise",
+      "model": "Sphinx",
+      "vertices": 987,
+      "indices": 4248
+    },
+    {
+      "name": "Sphinx_Sculpted_Face__Sculpture",
+      "zone": "Sphinx_Sculpted_Face",
+      "mat": "Sculpture",
+      "model": "Sphinx",
+      "vertices": 50341,
+      "indices": 283683
+    },
+    {
+      "name": "Sphinx_Sculpted_Lion__Sculpture",
+      "zone": "Sphinx_Sculpted_Lion",
+      "mat": "Sculpture",
+      "model": "Sphinx",
+      "vertices": 121707,
+      "indices": 659934
+    },
+    {
+      "name": "Sphinx_Tail__Sculpture",
+      "zone": "Sphinx_Tail",
+      "mat": "Sculpture",
+      "model": "Sphinx",
+      "vertices": 1245,
+      "indices": 5832
+    },
+    {
+      "name": "Temple_Animated_Pool__Water",
+      "zone": "Temple_Animated_Pool",
+      "mat": "Water",
+      "model": "Temple",
+      "vertices": 2013,
+      "indices": 11520
+    },
+    {
+      "name": "Temple_Braziers__Ember",
+      "zone": "Temple_Braziers",
+      "mat": "Ember",
+      "model": "Temple",
+      "vertices": 8550,
+      "indices": 45360
+    },
+    {
+      "name": "Temple_Braziers__Gold",
+      "zone": "Temple_Braziers",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 2050,
+      "indices": 9600
+    },
+    {
+      "name": "Temple_Braziers__Granite",
+      "zone": "Temple_Braziers",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 1320,
+      "indices": 1320
+    },
+    {
+      "name": "Temple_Braziers__Ink",
+      "zone": "Temple_Braziers",
+      "mat": "Ink",
+      "model": "Temple",
+      "vertices": 820,
+      "indices": 2400
+    },
+    {
+      "name": "Temple_Courtyard__Floor",
+      "zone": "Temple_Courtyard",
+      "mat": "Floor",
+      "model": "Temple",
+      "vertices": 17952,
+      "indices": 17952
+    },
+    {
+      "name": "Temple_Entrance_Columns__Casing",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 1890,
+      "indices": 6864
+    },
+    {
+      "name": "Temple_Entrance_Columns__Gold",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 3024,
+      "indices": 12672
+    },
+    {
+      "name": "Temple_Entrance_Columns__Granite",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Entrance_Columns__Lapis",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 844,
+      "indices": 2496
+    },
+    {
+      "name": "Temple_Entrance_Columns__LimestoneA",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 1300,
+      "indices": 5760
+    },
+    {
+      "name": "Temple_Entrance_Columns__LimestoneB",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 520,
+      "indices": 2304
+    },
+    {
+      "name": "Temple_Entrance_Columns__LimestoneC",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 1560,
+      "indices": 6912
+    },
+    {
+      "name": "Temple_Entrance_Columns__Ochre",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 260,
+      "indices": 768
+    },
+    {
+      "name": "Temple_Entrance_Columns__Sandstone",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 780,
+      "indices": 3456
+    },
+    {
+      "name": "Temple_Entrance_Columns__Turquoise",
+      "zone": "Temple_Entrance_Columns",
+      "mat": "Turquoise",
+      "model": "Temple",
+      "vertices": 1920,
+      "indices": 9408
+    },
+    {
+      "name": "Temple_Entrance_Portal__Casing",
+      "zone": "Temple_Entrance_Portal",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 2244,
+      "indices": 2244
+    },
+    {
+      "name": "Temple_Entrance_Portal__Gold",
+      "zone": "Temple_Entrance_Portal",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 384,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Entrance_Portal__Granite",
+      "zone": "Temple_Entrance_Portal",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Entrance_Stairs__Casing",
+      "zone": "Temple_Entrance_Stairs",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 660,
+      "indices": 660
+    },
+    {
+      "name": "Temple_Entrance_Stairs__Floor",
+      "zone": "Temple_Entrance_Stairs",
+      "mat": "Floor",
+      "model": "Temple",
+      "vertices": 7920,
+      "indices": 7920
+    },
+    {
+      "name": "Temple_Entrance_Stairs__Sandstone",
+      "zone": "Temple_Entrance_Stairs",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 132,
+      "indices": 132
+    },
+    {
+      "name": "Temple_Exterior_Reliefs__Gold",
+      "zone": "Temple_Exterior_Reliefs",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 8404,
+      "indices": 30720
+    },
+    {
+      "name": "Temple_Exterior_Reliefs__Ink",
+      "zone": "Temple_Exterior_Reliefs",
+      "mat": "Ink",
+      "model": "Temple",
+      "vertices": 7498,
+      "indices": 28248
+    },
+    {
+      "name": "Temple_Exterior_Reliefs__Lapis",
+      "zone": "Temple_Exterior_Reliefs",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 384,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Exterior_Reliefs__Mural",
+      "zone": "Temple_Exterior_Reliefs",
+      "mat": "Mural",
+      "model": "Temple",
+      "vertices": 8,
+      "indices": 12
+    },
+    {
+      "name": "Temple_Exterior_Side_Cornices__Casing",
+      "zone": "Temple_Exterior_Side_Cornices",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Exterior_Side_Cornices__Gold",
+      "zone": "Temple_Exterior_Side_Cornices",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Exterior_Side_Cornices__Granite",
+      "zone": "Temple_Exterior_Side_Cornices",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Exterior_Side_Cornices__Lapis",
+      "zone": "Temple_Exterior_Side_Cornices",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Exterior_Side_Cornices__Ochre",
+      "zone": "Temple_Exterior_Side_Cornices",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Exterior_Side_Pilasters__Casing",
+      "zone": "Temple_Exterior_Side_Pilasters",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 1584,
+      "indices": 1584
+    },
+    {
+      "name": "Temple_Exterior_Side_Pilasters__LimestoneA",
+      "zone": "Temple_Exterior_Side_Pilasters",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 7524,
+      "indices": 7524
+    },
+    {
+      "name": "Temple_Exterior_Side_Pilasters__LimestoneB",
+      "zone": "Temple_Exterior_Side_Pilasters",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 2640,
+      "indices": 2640
+    },
+    {
+      "name": "Temple_Exterior_Side_Pilasters__LimestoneC",
+      "zone": "Temple_Exterior_Side_Pilasters",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 5676,
+      "indices": 5676
+    },
+    {
+      "name": "Temple_Exterior_Side_Pilasters__Sandstone",
+      "zone": "Temple_Exterior_Side_Pilasters",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 1584,
+      "indices": 1584
+    },
+    {
+      "name": "Temple_Facade_Cornices__Casing",
+      "zone": "Temple_Facade_Cornices",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 792,
+      "indices": 792
+    },
+    {
+      "name": "Temple_Facade_Cornices__Gold",
+      "zone": "Temple_Facade_Cornices",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 609,
+      "indices": 609
+    },
+    {
+      "name": "Temple_Facade_Cornices__Granite",
+      "zone": "Temple_Facade_Cornices",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Facade_Cornices__Lapis",
+      "zone": "Temple_Facade_Cornices",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 396,
+      "indices": 396
+    },
+    {
+      "name": "Temple_Facade_Cornices__Ochre",
+      "zone": "Temple_Facade_Cornices",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 444,
+      "indices": 444
+    },
+    {
+      "name": "Temple_Facade_Cornices__Turquoise",
+      "zone": "Temple_Facade_Cornices",
+      "mat": "Turquoise",
+      "model": "Temple",
+      "vertices": 63,
+      "indices": 63
+    },
+    {
+      "name": "Temple_Foundation__Sandstone",
+      "zone": "Temple_Foundation",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Front_Pylons__LimestoneA",
+      "zone": "Temple_Front_Pylons",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 13200,
+      "indices": 13200
+    },
+    {
+      "name": "Temple_Front_Pylons__LimestoneB",
+      "zone": "Temple_Front_Pylons",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 7260,
+      "indices": 7260
+    },
+    {
+      "name": "Temple_Front_Pylons__LimestoneC",
+      "zone": "Temple_Front_Pylons",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 13068,
+      "indices": 13068
+    },
+    {
+      "name": "Temple_Front_Pylons__Sandstone",
+      "zone": "Temple_Front_Pylons",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 2772,
+      "indices": 2772
+    },
+    {
+      "name": "Temple_Guardian_Statues__Gold",
+      "zone": "Temple_Guardian_Statues",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 1548,
+      "indices": 2496
+    },
+    {
+      "name": "Temple_Guardian_Statues__Granite",
+      "zone": "Temple_Guardian_Statues",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Guardian_Statues__Lapis",
+      "zone": "Temple_Guardian_Statues",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 1912,
+      "indices": 2544
+    },
+    {
+      "name": "Temple_Guardian_Statues__Sculpture",
+      "zone": "Temple_Guardian_Statues",
+      "mat": "Sculpture",
+      "model": "Temple",
+      "vertices": 19914,
+      "indices": 109704
+    },
+    {
+      "name": "Temple_Hall_Paving__Floor",
+      "zone": "Temple_Hall_Paving",
+      "mat": "Floor",
+      "model": "Temple",
+      "vertices": 68376,
+      "indices": 68376
+    },
+    {
+      "name": "Temple_Hall_Walls__LimestoneA",
+      "zone": "Temple_Hall_Walls",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 22440,
+      "indices": 22440
+    },
+    {
+      "name": "Temple_Hall_Walls__LimestoneB",
+      "zone": "Temple_Hall_Walls",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 8976,
+      "indices": 8976
+    },
+    {
+      "name": "Temple_Hall_Walls__LimestoneC",
+      "zone": "Temple_Hall_Walls",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 18084,
+      "indices": 18084
+    },
+    {
+      "name": "Temple_Hall_Walls__Sandstone",
+      "zone": "Temple_Hall_Walls",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 5412,
+      "indices": 5412
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__Casing",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 7560,
+      "indices": 27456
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__Gold",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 12096,
+      "indices": 50688
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__Granite",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 1056,
+      "indices": 1056
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__Lapis",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 3376,
+      "indices": 9984
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__LimestoneA",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 5980,
+      "indices": 26496
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__LimestoneB",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 3900,
+      "indices": 17280
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__LimestoneC",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 6240,
+      "indices": 27648
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__Ochre",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 1040,
+      "indices": 3072
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__Sandstone",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 520,
+      "indices": 2304
+    },
+    {
+      "name": "Temple_Hypostyle_Columns__Turquoise",
+      "zone": "Temple_Hypostyle_Columns",
+      "mat": "Turquoise",
+      "model": "Temple",
+      "vertices": 7680,
+      "indices": 37632
+    },
+    {
+      "name": "Temple_Interior_Frieze__Casing",
+      "zone": "Temple_Interior_Frieze",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Interior_Frieze__Gold",
+      "zone": "Temple_Interior_Frieze",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Interior_Frieze__Granite",
+      "zone": "Temple_Interior_Frieze",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Interior_Frieze__Lapis",
+      "zone": "Temple_Interior_Frieze",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Interior_Frieze__Ochre",
+      "zone": "Temple_Interior_Frieze",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Interior_Frieze__Turquoise",
+      "zone": "Temple_Interior_Frieze",
+      "mat": "Turquoise",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Interior_Reliefs__Gold",
+      "zone": "Temple_Interior_Reliefs",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 2304,
+      "indices": 3168
+    },
+    {
+      "name": "Temple_Interior_Reliefs__Lapis",
+      "zone": "Temple_Interior_Reliefs",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 2304,
+      "indices": 3168
+    },
+    {
+      "name": "Temple_Interior_Reliefs__Mural",
+      "zone": "Temple_Interior_Reliefs",
+      "mat": "Mural",
+      "model": "Temple",
+      "vertices": 48,
+      "indices": 72
+    },
+    {
+      "name": "Temple_Offerings__Casing",
+      "zone": "Temple_Offerings",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 792,
+      "indices": 792
+    },
+    {
+      "name": "Temple_Offerings__Gold",
+      "zone": "Temple_Offerings",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 1476,
+      "indices": 4320
+    },
+    {
+      "name": "Temple_Offerings__Lapis",
+      "zone": "Temple_Offerings",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 2514,
+      "indices": 9192
+    },
+    {
+      "name": "Temple_Offerings__Ochre",
+      "zone": "Temple_Offerings",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 1230,
+      "indices": 6000
+    },
+    {
+      "name": "Temple_Offerings__Sandstone",
+      "zone": "Temple_Offerings",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 1476,
+      "indices": 7200
+    },
+    {
+      "name": "Temple_Pool_Basin__Granite",
+      "zone": "Temple_Pool_Basin",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Pool_Basin__PoolTile",
+      "zone": "Temple_Pool_Basin",
+      "mat": "PoolTile",
+      "model": "Temple",
+      "vertices": 5940,
+      "indices": 5940
+    },
+    {
+      "name": "Temple_Pool_Coping__Casing",
+      "zone": "Temple_Pool_Coping",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Pool_Coping__Gold",
+      "zone": "Temple_Pool_Coping",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 192,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Pool_Mosaic__Gold",
+      "zone": "Temple_Pool_Mosaic",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 2784,
+      "indices": 3828
+    },
+    {
+      "name": "Temple_Pool_Mosaic__Lapis",
+      "zone": "Temple_Pool_Mosaic",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 2880,
+      "indices": 3960
+    },
+    {
+      "name": "Temple_Pool_Mosaic__Ochre",
+      "zone": "Temple_Pool_Mosaic",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 2112,
+      "indices": 2904
+    },
+    {
+      "name": "Temple_Pool_Mosaic__Turquoise",
+      "zone": "Temple_Pool_Mosaic",
+      "mat": "Turquoise",
+      "model": "Temple",
+      "vertices": 2784,
+      "indices": 3828
+    },
+    {
+      "name": "Temple_Pool_Steps__Casing",
+      "zone": "Temple_Pool_Steps",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Pylon_Towers__Casing",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Pylon_Towers__Gold",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 9908,
+      "indices": 36000
+    },
+    {
+      "name": "Temple_Pylon_Towers__Lapis",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Pylon_Towers__LimestoneA",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 2376,
+      "indices": 2376
+    },
+    {
+      "name": "Temple_Pylon_Towers__LimestoneB",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 1320,
+      "indices": 1320
+    },
+    {
+      "name": "Temple_Pylon_Towers__LimestoneC",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 1848,
+      "indices": 1848
+    },
+    {
+      "name": "Temple_Pylon_Towers__Ochre",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Pylon_Towers__Sandstone",
+      "zone": "Temple_Pylon_Towers",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 1056,
+      "indices": 1056
+    },
+    {
+      "name": "Temple_Removable_Roof__Casing",
+      "zone": "Temple_Removable_Roof",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Removable_Roof__Lapis",
+      "zone": "Temple_Removable_Roof",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Removable_Roof__LimestoneB",
+      "zone": "Temple_Removable_Roof",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 6732,
+      "indices": 6732
+    },
+    {
+      "name": "Temple_Removable_Roof__Sandstone",
+      "zone": "Temple_Removable_Roof",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 1584,
+      "indices": 1584
+    },
+    {
+      "name": "Temple_Sanctuary_Altar__Casing",
+      "zone": "Temple_Sanctuary_Altar",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 1716,
+      "indices": 1716
+    },
+    {
+      "name": "Temple_Sanctuary_Altar__Gold",
+      "zone": "Temple_Sanctuary_Altar",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 156,
+      "indices": 156
+    },
+    {
+      "name": "Temple_Sanctuary_Altar__Granite",
+      "zone": "Temple_Sanctuary_Altar",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 660,
+      "indices": 660
+    },
+    {
+      "name": "Temple_Sanctuary_Altar__Lapis",
+      "zone": "Temple_Sanctuary_Altar",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 5916,
+      "indices": 22224
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__Casing",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 3780,
+      "indices": 13728
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__Gold",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 6048,
+      "indices": 25344
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__Granite",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "Granite",
+      "model": "Temple",
+      "vertices": 528,
+      "indices": 528
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__Lapis",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 1688,
+      "indices": 4992
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__LimestoneA",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 3900,
+      "indices": 17280
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__LimestoneB",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 1040,
+      "indices": 4608
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__LimestoneC",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 1820,
+      "indices": 8064
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__Ochre",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "Ochre",
+      "model": "Temple",
+      "vertices": 520,
+      "indices": 1536
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__Sandstone",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 1560,
+      "indices": 6912
+    },
+    {
+      "name": "Temple_Sanctuary_Columns__Turquoise",
+      "zone": "Temple_Sanctuary_Columns",
+      "mat": "Turquoise",
+      "model": "Temple",
+      "vertices": 3840,
+      "indices": 18816
+    },
+    {
+      "name": "Temple_Sanctuary_Portal__Casing",
+      "zone": "Temple_Sanctuary_Portal",
+      "mat": "Casing",
+      "model": "Temple",
+      "vertices": 1980,
+      "indices": 1980
+    },
+    {
+      "name": "Temple_Sanctuary_Portal__Gold",
+      "zone": "Temple_Sanctuary_Portal",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 264,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Sanctuary_Portal__Lapis",
+      "zone": "Temple_Sanctuary_Portal",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 132,
+      "indices": 132
+    },
+    {
+      "name": "Temple_Sanctuary_Relief__Gold",
+      "zone": "Temple_Sanctuary_Relief",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 192,
+      "indices": 264
+    },
+    {
+      "name": "Temple_Sanctuary_Relief__Mural",
+      "zone": "Temple_Sanctuary_Relief",
+      "mat": "Mural",
+      "model": "Temple",
+      "vertices": 4,
+      "indices": 6
+    },
+    {
+      "name": "Temple_Sanctuary_Walls__LimestoneA",
+      "zone": "Temple_Sanctuary_Walls",
+      "mat": "LimestoneA",
+      "model": "Temple",
+      "vertices": 32340,
+      "indices": 32340
+    },
+    {
+      "name": "Temple_Sanctuary_Walls__LimestoneB",
+      "zone": "Temple_Sanctuary_Walls",
+      "mat": "LimestoneB",
+      "model": "Temple",
+      "vertices": 12540,
+      "indices": 12540
+    },
+    {
+      "name": "Temple_Sanctuary_Walls__LimestoneC",
+      "zone": "Temple_Sanctuary_Walls",
+      "mat": "LimestoneC",
+      "model": "Temple",
+      "vertices": 25344,
+      "indices": 25344
+    },
+    {
+      "name": "Temple_Sanctuary_Walls__Sandstone",
+      "zone": "Temple_Sanctuary_Walls",
+      "mat": "Sandstone",
+      "model": "Temple",
+      "vertices": 5016,
+      "indices": 5016
+    },
+    {
+      "name": "Temple_Winged_Sun__Gold",
+      "zone": "Temple_Winged_Sun",
+      "mat": "Gold",
+      "model": "Temple",
+      "vertices": 5079,
+      "indices": 21840
+    },
+    {
+      "name": "Temple_Winged_Sun__Lapis",
+      "zone": "Temple_Winged_Sun",
+      "mat": "Lapis",
+      "model": "Temple",
+      "vertices": 228,
+      "indices": 228
+    },
+    {
+      "name": "Temple_Winged_Sun__Turquoise",
+      "zone": "Temple_Winged_Sun",
+      "mat": "Turquoise",
+      "model": "Temple",
+      "vertices": 120,
+      "indices": 120
+    }
+  ],
+  "colliders": [
+    {
+      "zone": "Sphinx_Plinth",
+      "name": "Stone base",
+      "c": [
+        0,
+        0.2,
+        0
+      ],
+      "s": [
+        11.9,
+        0.35,
+        24
+      ]
+    },
+    {
+      "zone": "Sphinx_Plinth",
+      "name": "Stone base",
+      "c": [
+        0,
+        0.55,
+        0
+      ],
+      "s": [
+        11.4,
+        0.35,
+        23.5
+      ]
+    },
+    {
+      "zone": "Sphinx_Sculpted_Lion",
+      "name": "Main body",
+      "c": [
+        0,
+        2.25,
+        -1.5
+      ],
+      "s": [
+        4.5,
+        3.1,
+        13.5
+      ]
+    },
+    {
+      "zone": "Sphinx_Sculpted_Lion",
+      "name": "Foreleg",
+      "c": [
+        -1.95,
+        1.2,
+        7.45
+      ],
+      "s": [
+        2.2,
+        1.25,
+        6.9
+      ]
+    },
+    {
+      "zone": "Sphinx_Sculpted_Lion",
+      "name": "Foreleg",
+      "c": [
+        1.95,
+        1.2,
+        7.45
+      ],
+      "s": [
+        2.2,
+        1.25,
+        6.9
+      ]
+    },
+    {
+      "zone": "Sphinx_Sculpted_Face",
+      "name": "Head",
+      "c": [
+        0,
+        7.03,
+        3.7
+      ],
+      "s": [
+        2.7,
+        3.0,
+        2.8
+      ]
+    },
+    {
+      "zone": "Temple_Courtyard",
+      "name": "Walkable paving",
+      "c": [
+        0.0,
+        0.04000000000000001,
+        25.85
+      ],
+      "s": [
+        40,
+        0.24,
+        6.300000000000001
+      ]
+    },
+    {
+      "zone": "Temple_Courtyard",
+      "name": "Walkable paving",
+      "c": [
+        -13.25,
+        0.04000000000000001,
+        21.15
+      ],
+      "s": [
+        13.5,
+        0.24,
+        3.099999999999998
+      ]
+    },
+    {
+      "zone": "Temple_Courtyard",
+      "name": "Walkable paving",
+      "c": [
+        13.25,
+        0.04000000000000001,
+        21.15
+      ],
+      "s": [
+        13.5,
+        0.24,
+        3.099999999999998
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Stairs",
+      "name": "Step",
+      "c": [
+        0,
+        0.159,
+        22.4
+      ],
+      "s": [
+        13,
+        0.318,
+        0.65
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Stairs",
+      "name": "Step",
+      "c": [
+        0,
+        0.238,
+        21.75
+      ],
+      "s": [
+        13,
+        0.476,
+        0.65
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Stairs",
+      "name": "Step",
+      "c": [
+        0,
+        0.317,
+        21.099999999999998
+      ],
+      "s": [
+        13,
+        0.634,
+        0.65
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Stairs",
+      "name": "Step",
+      "c": [
+        0,
+        0.396,
+        20.45
+      ],
+      "s": [
+        13,
+        0.792,
+        0.65
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Stairs",
+      "name": "Step",
+      "c": [
+        0,
+        0.47500000000000003,
+        19.799999999999997
+      ],
+      "s": [
+        13,
+        0.9500000000000001,
+        0.65
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Stairs",
+      "name": "Walkable paving",
+      "c": [
+        0.0,
+        0.7549999999999999,
+        17.700000000000003
+      ],
+      "s": [
+        32,
+        0.39,
+        3.8000000000000007
+      ]
+    },
+    {
+      "zone": "Temple_Hall_Paving",
+      "name": "Walkable paving",
+      "c": [
+        -10.2,
+        0.7549999999999999,
+        -6.5
+      ],
+      "s": [
+        11.6,
+        0.39,
+        45
+      ]
+    },
+    {
+      "zone": "Temple_Hall_Paving",
+      "name": "Walkable paving",
+      "c": [
+        10.2,
+        0.7549999999999999,
+        -6.5
+      ],
+      "s": [
+        11.6,
+        0.39,
+        45
+      ]
+    },
+    {
+      "zone": "Temple_Hall_Paving",
+      "name": "Walkable paving",
+      "c": [
+        0.0,
+        0.7549999999999999,
+        12.0
+      ],
+      "s": [
+        8.8,
+        0.39,
+        8.0
+      ]
+    },
+    {
+      "zone": "Temple_Hall_Paving",
+      "name": "Walkable paving",
+      "c": [
+        0.0,
+        0.7549999999999999,
+        -18.5
+      ],
+      "s": [
+        8.8,
+        0.39,
+        21.0
+      ]
+    },
+    {
+      "zone": "Temple_Hall_Walls",
+      "name": "Wall",
+      "c": [
+        -15.1,
+        6.25,
+        0.39999999999999947
+      ],
+      "s": [
+        1.4,
+        10.6,
+        31.6
+      ]
+    },
+    {
+      "zone": "Temple_Hall_Walls",
+      "name": "Wall",
+      "c": [
+        15.1,
+        6.25,
+        0.39999999999999947
+      ],
+      "s": [
+        1.4,
+        10.6,
+        31.6
+      ]
+    },
+    {
+      "zone": "Temple_Front_Pylons",
+      "name": "Wall",
+      "c": [
+        -9.6,
+        6.25,
+        16.0
+      ],
+      "s": [
+        12.4,
+        10.6,
+        2.0
+      ]
+    },
+    {
+      "zone": "Temple_Front_Pylons",
+      "name": "Wall",
+      "c": [
+        9.6,
+        6.25,
+        16.0
+      ],
+      "s": [
+        12.4,
+        10.6,
+        2.0
+      ]
+    },
+    {
+      "zone": "Temple_Front_Pylons",
+      "name": "Wall",
+      "c": [
+        0.0,
+        9.55,
+        16.0
+      ],
+      "s": [
+        6.8,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "zone": "Temple_Pylon_Towers",
+      "name": "Tower",
+      "c": [
+        -10.45,
+        13.45,
+        16.16
+      ],
+      "s": [
+        10.8,
+        3.9,
+        3.5
+      ]
+    },
+    {
+      "zone": "Temple_Pylon_Towers",
+      "name": "Tower",
+      "c": [
+        10.45,
+        13.45,
+        16.16
+      ],
+      "s": [
+        10.8,
+        3.9,
+        3.5
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Walls",
+      "name": "Wall",
+      "c": [
+        -9.375,
+        6.25,
+        -15.1
+      ],
+      "s": [
+        11.45,
+        10.6,
+        1.1
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Walls",
+      "name": "Wall",
+      "c": [
+        9.375,
+        6.25,
+        -15.1
+      ],
+      "s": [
+        11.45,
+        10.6,
+        1.1
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Walls",
+      "name": "Wall",
+      "c": [
+        0.0,
+        9.350000000000001,
+        -15.1
+      ],
+      "s": [
+        7.3,
+        4.4,
+        1.1
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Walls",
+      "name": "Wall",
+      "c": [
+        -15.1,
+        6.25,
+        -22.05
+      ],
+      "s": [
+        1.4,
+        10.6,
+        13.9
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Walls",
+      "name": "Wall",
+      "c": [
+        15.1,
+        6.25,
+        -22.05
+      ],
+      "s": [
+        1.4,
+        10.6,
+        13.9
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Walls",
+      "name": "Wall",
+      "c": [
+        0.0,
+        6.25,
+        -29
+      ],
+      "s": [
+        31.6,
+        10.6,
+        1.4
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        -9.0,
+        5.8,
+        12
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        -9.0,
+        5.8,
+        5
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        -9.0,
+        5.8,
+        -2
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        -9.0,
+        5.8,
+        -9
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Columns",
+      "name": "Column",
+      "c": [
+        -9.0,
+        5.8,
+        -21
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Columns",
+      "name": "Column",
+      "c": [
+        -9.0,
+        5.8,
+        -26
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        9.0,
+        5.8,
+        12
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        9.0,
+        5.8,
+        5
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        9.0,
+        5.8,
+        -2
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Hypostyle_Columns",
+      "name": "Column",
+      "c": [
+        9.0,
+        5.8,
+        -9
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Columns",
+      "name": "Column",
+      "c": [
+        9.0,
+        5.8,
+        -21
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Columns",
+      "name": "Column",
+      "c": [
+        9.0,
+        5.8,
+        -26
+      ],
+      "s": [
+        1.78,
+        9.7,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Columns",
+      "name": "Column",
+      "c": [
+        -6.0,
+        5.15,
+        18.2
+      ],
+      "s": [
+        1.78,
+        8.4,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Entrance_Columns",
+      "name": "Column",
+      "c": [
+        6.0,
+        5.15,
+        18.2
+      ],
+      "s": [
+        1.78,
+        8.4,
+        1.78
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Altar",
+      "name": "Altar base",
+      "c": [
+        0,
+        1.39,
+        -25.3
+      ],
+      "s": [
+        6,
+        0.88,
+        4.6
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Altar",
+      "name": "Altar",
+      "c": [
+        0,
+        2.15,
+        -25.3
+      ],
+      "s": [
+        3.65,
+        1.1,
+        1.92
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Altar",
+      "name": "Obelisk",
+      "c": [
+        -5.5,
+        3.2,
+        -25.3
+      ],
+      "s": [
+        1.2,
+        4.6,
+        1.2
+      ]
+    },
+    {
+      "zone": "Temple_Sanctuary_Altar",
+      "name": "Obelisk",
+      "c": [
+        5.5,
+        3.2,
+        -25.3
+      ],
+      "s": [
+        1.2,
+        4.6,
+        1.2
+      ]
+    },
+    {
+      "zone": "Temple_Removable_Roof",
+      "name": "Roof",
+      "c": [
+        -10.1,
+        11.76,
+        -6.4
+      ],
+      "s": [
+        11.8,
+        0.56,
+        46.8
+      ]
+    },
+    {
+      "zone": "Temple_Removable_Roof",
+      "name": "Roof",
+      "c": [
+        10.1,
+        11.76,
+        -6.4
+      ],
+      "s": [
+        11.8,
+        0.56,
+        46.8
+      ]
+    },
+    {
+      "zone": "Temple_Removable_Roof",
+      "name": "Roof",
+      "c": [
+        0.0,
+        11.76,
+        12.65
+      ],
+      "s": [
+        8.4,
+        0.56,
+        8.7
+      ]
+    },
+    {
+      "zone": "Temple_Removable_Roof",
+      "name": "Roof",
+      "c": [
+        0.0,
+        11.76,
+        -19.05
+      ],
+      "s": [
+        8.4,
+        0.56,
+        21.5
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Basin",
+      "name": "Walkable paving",
+      "c": [
+        0.0,
+        0.01999999999999999,
+        0.0
+      ],
+      "s": [
+        8.0,
+        0.28,
+        15.2
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Basin",
+      "name": "Pool rim wall",
+      "c": [
+        -4.2,
+        0.5,
+        0
+      ],
+      "s": [
+        0.4,
+        0.8,
+        15.95
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Coping",
+      "name": "Pool edge",
+      "c": [
+        -4.2,
+        0.98,
+        0
+      ],
+      "s": [
+        0.65,
+        0.17,
+        16.5
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Basin",
+      "name": "Pool rim wall",
+      "c": [
+        4.2,
+        0.5,
+        0
+      ],
+      "s": [
+        0.4,
+        0.8,
+        15.95
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Coping",
+      "name": "Pool edge",
+      "c": [
+        4.2,
+        0.98,
+        0
+      ],
+      "s": [
+        0.65,
+        0.17,
+        16.5
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Basin",
+      "name": "Pool rim wall",
+      "c": [
+        0,
+        0.5,
+        -7.8
+      ],
+      "s": [
+        8.35,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Coping",
+      "name": "Pool edge",
+      "c": [
+        0,
+        0.98,
+        -7.8
+      ],
+      "s": [
+        8.5,
+        0.17,
+        0.65
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Basin",
+      "name": "Pool rim wall",
+      "c": [
+        0,
+        0.5,
+        7.8
+      ],
+      "s": [
+        8.35,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Coping",
+      "name": "Pool edge",
+      "c": [
+        0,
+        0.98,
+        7.8
+      ],
+      "s": [
+        8.5,
+        0.17,
+        0.65
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Steps",
+      "name": "Pool stair",
+      "c": [
+        0,
+        0.25,
+        6.35
+      ],
+      "s": [
+        2.4,
+        0.18,
+        0.32
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Steps",
+      "name": "Pool stair",
+      "c": [
+        0,
+        0.33999999999999997,
+        6.67
+      ],
+      "s": [
+        2.4,
+        0.36,
+        0.32
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Steps",
+      "name": "Pool stair",
+      "c": [
+        0,
+        0.43000000000000005,
+        6.989999999999999
+      ],
+      "s": [
+        2.4,
+        0.54,
+        0.32
+      ]
+    },
+    {
+      "zone": "Temple_Pool_Steps",
+      "name": "Pool stair",
+      "c": [
+        0,
+        0.52,
+        7.31
+      ],
+      "s": [
+        2.4,
+        0.72,
+        0.32
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        -5.9,
+        1.45,
+        13.7
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        5.9,
+        1.45,
+        13.7
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        -5.9,
+        1.45,
+        1.6
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        5.9,
+        1.45,
+        1.6
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        -5.9,
+        1.45,
+        -10.8
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        5.9,
+        1.45,
+        -10.8
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        -4.7,
+        1.45,
+        -22
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        4.7,
+        1.45,
+        -22
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        -8.3,
+        0.66,
+        20.8
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Braziers",
+      "name": "Brazier",
+      "c": [
+        8.3,
+        0.66,
+        20.8
+      ],
+      "s": [
+        1.12,
+        1,
+        1.12
+      ]
+    },
+    {
+      "zone": "Temple_Offerings",
+      "name": "Offering bench",
+      "c": [
+        -12.5,
+        1.37,
+        7
+      ],
+      "s": [
+        1.7,
+        0.84,
+        3.1
+      ]
+    },
+    {
+      "zone": "Temple_Offerings",
+      "name": "Offering bench",
+      "c": [
+        -12.5,
+        1.37,
+        -5
+      ],
+      "s": [
+        1.7,
+        0.84,
+        3.1
+      ]
+    },
+    {
+      "zone": "Temple_Offerings",
+      "name": "Offering bench",
+      "c": [
+        -12.5,
+        1.37,
+        -19
+      ],
+      "s": [
+        1.7,
+        0.84,
+        3.1
+      ]
+    },
+    {
+      "zone": "Temple_Offerings",
+      "name": "Offering bench",
+      "c": [
+        12.5,
+        1.37,
+        7
+      ],
+      "s": [
+        1.7,
+        0.84,
+        3.1
+      ]
+    },
+    {
+      "zone": "Temple_Offerings",
+      "name": "Offering bench",
+      "c": [
+        12.5,
+        1.37,
+        -5
+      ],
+      "s": [
+        1.7,
+        0.84,
+        3.1
+      ]
+    },
+    {
+      "zone": "Temple_Offerings",
+      "name": "Offering bench",
+      "c": [
+        12.5,
+        1.37,
+        -19
+      ],
+      "s": [
+        1.7,
+        0.84,
+        3.1
+      ]
+    },
+    {
+      "zone": "Temple_Guardian_Statues",
+      "name": "Guardian",
+      "c": [
+        -12.1,
+        2.1,
+        20.9
+      ],
+      "s": [
+        2.15,
+        3.6,
+        2.5
+      ]
+    },
+    {
+      "zone": "Temple_Guardian_Statues",
+      "name": "Guardian",
+      "c": [
+        12.1,
+        2.1,
+        20.9
+      ],
+      "s": [
+        2.15,
+        3.6,
+        2.5
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "c": [
+        -5.9,
+        2.7,
+        13.7
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        5.9,
+        2.7,
+        13.7
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        -5.9,
+        2.7,
+        1.6
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        5.9,
+        2.7,
+        1.6
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        -5.9,
+        2.7,
+        -10.8
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        5.9,
+        2.7,
+        -10.8
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        -4.7,
+        2.7,
+        -22
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        4.7,
+        2.7,
+        -22
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        -8.3,
+        1.91,
+        20.8
+      ],
+      "range": 12,
+      "intensity": 2.8
+    },
+    {
+      "c": [
+        8.3,
+        1.91,
+        20.8
+      ],
+      "range": 12,
+      "intensity": 2.8
+    }
+  ]
+}

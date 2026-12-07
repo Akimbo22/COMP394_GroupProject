@@ -59,8 +59,16 @@ public class PlayerHealth : MonoBehaviour
     [Header("Death UI")]
     [SerializeField] private DeathUIManager deathUIManager;
 
+    [Tooltip(
+        "Seconds to allow the death animation and " +
+        "transition to finish before loading GameOver.")]
     [Min(0f)]
-    [SerializeField] private float deathScreenDelay = 1.5f;
+    [SerializeField] private float deathScreenDelay = 5f;
+
+    [Tooltip(
+        "Scene loaded after the death animation delay. " +
+        "Leave empty to use DeathUIManager instead.")]
+    [SerializeField] private string gameOverScene = "GameOver";
 
     [Header("Damage Flash - Character Model")]
     [Tooltip(
@@ -75,6 +83,7 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private float flashDuration = 0.15f;
 
     // PRIVATE VARIABLES
+
     private int currentHealth;
 
     private AudioSource audioSource;
@@ -84,15 +93,18 @@ public class PlayerHealth : MonoBehaviour
 
     private bool outOfBoundsCooldown = false;
     private bool deathTriggered = false;
+    private bool deathTransitionStarted = false;
 
-    // Shader color properties
+    private float deathStartedAt;
+
+    // SHADER PROPERTIES
+
     private static readonly int BaseColorID =
         Shader.PropertyToID("_BaseColor");
 
     private static readonly int ColorID =
         Shader.PropertyToID("_Color");
 
-    // Store each character material slot.
     private class FlashSlot
     {
         public Renderer renderer;
@@ -105,17 +117,15 @@ public class PlayerHealth : MonoBehaviour
         new List<FlashSlot>();
 
     // PUBLIC HEALTH INFORMATION
+
     public int MaxHealth => maxHealth;
     public int CurrentHealth => currentHealth;
     public bool IsDead => currentHealth <= 0;
 
-    // Events used by HeroController
     public event Action Damaged;
     public event Action Died;
 
-    // --------------------------------------------------
     // INITIALIZATION
-    // --------------------------------------------------
 
     private void Awake()
     {
@@ -136,6 +146,13 @@ public class PlayerHealth : MonoBehaviour
         SetupDamageFlash();
 
         UpdateHealthUI();
+
+        Debug.Log(
+            "[DeathFix V2] PlayerHealth active on " +
+            gameObject.name +
+            "; scene: " + gameObject.scene.name +
+            "; delay: " + deathScreenDelay + "s",
+            this);
     }
 
     private void Start()
@@ -161,19 +178,18 @@ public class PlayerHealth : MonoBehaviour
     {
         maxHealth = Mathf.Max(1, maxHealth);
 
-        startingHealth = Mathf.Clamp(
-            startingHealth, 0, maxHealth);
+        startingHealth =
+            Mathf.Clamp(startingHealth, 0, maxHealth);
 
         fallDamage = Mathf.Max(0, fallDamage);
 
         flashDuration = Mathf.Max(0f, flashDuration);
 
-        deathScreenDelay = Mathf.Max(0f, deathScreenDelay);
+        deathScreenDelay =
+            Mathf.Max(0f, deathScreenDelay);
     }
 
-    // --------------------------------------------------
-    // FIND DEATH UI MANAGER
-    // --------------------------------------------------
+    // FIND DEATH UI
 
     private void FindDeathUIManager()
     {
@@ -185,16 +201,13 @@ public class PlayerHealth : MonoBehaviour
                 FindObjectsInactive.Include);
     }
 
-    // --------------------------------------------------
     // HEALTH BAR INITIALIZATION
-    // --------------------------------------------------
 
     private void SetupHealthBar()
     {
         if (healthBar == null)
             return;
 
-        // Automatically find the slider's Fill image.
         if (healthBar.fillRect != null)
         {
             Image fill =
@@ -213,13 +226,10 @@ public class PlayerHealth : MonoBehaviour
             Selectable.Transition.None;
     }
 
-    // --------------------------------------------------
     // UPDATE HEALTH UI
-    // --------------------------------------------------
 
     public void UpdateHealthUI()
     {
-        // Update the actual health slider.
         if (healthBar != null)
         {
             healthBar.minValue = 0f;
@@ -227,14 +237,12 @@ public class PlayerHealth : MonoBehaviour
             healthBar.value = currentHealth;
         }
 
-        // Display health numbers.
         if (healthText != null)
         {
             healthText.text =
                 currentHealth + " / " + maxHealth;
         }
 
-        // Automatically color the fill red.
         if (healthFillImage != null)
         {
             float percentage =
@@ -245,13 +253,10 @@ public class PlayerHealth : MonoBehaviour
                 fullHealthColor,
                 percentage);
 
-            // Completely disable fill at zero HP.
-            healthFillImage.enabled = currentHealth > 0;
+            healthFillImage.enabled =
+                currentHealth > 0;
         }
 
-        // FIX FOR THE BLACK BAR AT ZERO HP.
-        // Hide the entire slider, including any leftover
-        // fill, background, or slider graphics.
         if (healthBar != null && hideHealthBarAtZero)
         {
             healthBar.gameObject.SetActive(
@@ -259,9 +264,7 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    // --------------------------------------------------
     // TAKE DAMAGE
-    // --------------------------------------------------
 
     public void TakeDamage(int amount)
     {
@@ -275,7 +278,8 @@ public class PlayerHealth : MonoBehaviour
         if (amount <= 0 || IsDead)
             return;
 
-        // Preserve invulnerability while rolling.
+        // Rolling provides invulnerability.
+
         if (!ignoreRollInvulnerability &&
             heroController != null &&
             heroController.IsRolling)
@@ -283,21 +287,22 @@ public class PlayerHealth : MonoBehaviour
             return;
         }
 
-        currentHealth = Mathf.Max(
-            0, currentHealth - amount);
+        currentHealth =
+            Mathf.Max(0, currentHealth - amount);
 
         UpdateHealthUI();
 
         // Play hit sound.
+
         if (hitSound != null && audioSource != null)
         {
             audioSource.PlayOneShot(hitSound);
         }
 
-        // Flash character model.
+        // Flash character red.
+
         StartDamageFlash();
 
-        // Death or hit animation.
         if (IsDead)
         {
             HandleDeath();
@@ -308,27 +313,22 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    // --------------------------------------------------
     // HEAL PLAYER
-    // --------------------------------------------------
 
     public bool TryHeal(int amount)
     {
-        if (amount <= 0)
+        if (amount <= 0 ||
+            IsDead ||
+            currentHealth >= maxHealth)
+        {
             return false;
+        }
 
-        if (IsDead)
-            return false;
-
-        if (currentHealth >= maxHealth)
-            return false;
-
-        currentHealth = Mathf.Min(
-            maxHealth, currentHealth + amount);
+        currentHealth =
+            Mathf.Min(maxHealth, currentHealth + amount);
 
         UpdateHealthUI();
 
-        // Play healing sound.
         if (healSound != null && audioSource != null)
         {
             audioSource.PlayOneShot(healSound);
@@ -337,15 +337,14 @@ public class PlayerHealth : MonoBehaviour
         return true;
     }
 
-    // Compatibility with old potion scripts.
+    // Compatibility with existing potion scripts.
+
     public void AddHealth(int amount)
     {
         TryHeal(amount);
     }
 
-    // --------------------------------------------------
     // INSTANT DEATH
-    // --------------------------------------------------
 
     public void Kill()
     {
@@ -366,9 +365,7 @@ public class PlayerHealth : MonoBehaviour
         HandleDeath();
     }
 
-    // --------------------------------------------------
     // SETUP DAMAGE FLASH
-    // --------------------------------------------------
 
     private void SetupDamageFlash()
     {
@@ -376,9 +373,6 @@ public class PlayerHealth : MonoBehaviour
 
         GameObject target = characterModelForFlash;
 
-        // A prefab asset in the Project window is not
-        // the live model in the scene.
-        // If one was assigned, use the live Player instead.
         if (target == null ||
             !target.scene.IsValid() ||
             (target != gameObject &&
@@ -387,14 +381,11 @@ public class PlayerHealth : MonoBehaviour
             target = gameObject;
         }
 
-        // This includes SkinnedMeshRenderers used
-        // by animated 3D characters.
         Renderer[] renderers =
             target.GetComponentsInChildren<Renderer>(true);
 
         foreach (Renderer r in renderers)
         {
-            // Only flash character mesh renderers.
             if (!(r is SkinnedMeshRenderer) &&
                 !(r is MeshRenderer))
             {
@@ -412,12 +403,10 @@ public class PlayerHealth : MonoBehaviour
 
                 int propertyID;
 
-                // URP / HDRP / compatible shaders
                 if (mat.HasProperty(BaseColorID))
                 {
                     propertyID = BaseColorID;
                 }
-                // Built-in Standard / compatible shaders
                 else if (mat.HasProperty(ColorID))
                 {
                     propertyID = ColorID;
@@ -427,7 +416,6 @@ public class PlayerHealth : MonoBehaviour
                     continue;
                 }
 
-                // Save existing material overrides.
                 MaterialPropertyBlock original =
                     new MaterialPropertyBlock();
 
@@ -454,32 +442,30 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    // --------------------------------------------------
     // START DAMAGE FLASH
-    // --------------------------------------------------
 
     private void StartDamageFlash()
     {
         if (flashRoutine != null)
         {
             StopCoroutine(flashRoutine);
+
             RestoreDamageFlash();
+
             flashRoutine = null;
         }
 
-        // Try again if the model was added later.
         if (flashSlots.Count == 0)
             SetupDamageFlash();
 
         if (flashSlots.Count == 0)
             return;
 
-        flashRoutine = StartCoroutine(FlashDamage());
+        flashRoutine =
+            StartCoroutine(FlashDamage());
     }
 
-    // --------------------------------------------------
     // FLASH CHARACTER RED
-    // --------------------------------------------------
 
     private IEnumerator FlashDamage()
     {
@@ -492,14 +478,16 @@ public class PlayerHealth : MonoBehaviour
                 new MaterialPropertyBlock();
 
             slot.renderer.GetPropertyBlock(
-                block, slot.materialIndex);
+                block,
+                slot.materialIndex);
 
             block.SetColor(
                 slot.colorPropertyID,
                 flashColor);
 
             slot.renderer.SetPropertyBlock(
-                block, slot.materialIndex);
+                block,
+                slot.materialIndex);
         }
 
         yield return new WaitForSecondsRealtime(
@@ -510,9 +498,7 @@ public class PlayerHealth : MonoBehaviour
         flashRoutine = null;
     }
 
-    // --------------------------------------------------
-    // RESTORE ORIGINAL CHARACTER APPEARANCE
-    // --------------------------------------------------
+    // RESTORE CHARACTER APPEARANCE
 
     private void RestoreDamageFlash()
     {
@@ -521,11 +507,11 @@ public class PlayerHealth : MonoBehaviour
             if (slot.renderer == null)
                 continue;
 
-            // Restore previous material properties.
             if (slot.originalBlock.isEmpty)
             {
                 slot.renderer.SetPropertyBlock(
-                    null, slot.materialIndex);
+                    null,
+                    slot.materialIndex);
             }
             else
             {
@@ -538,6 +524,20 @@ public class PlayerHealth : MonoBehaviour
 
     private void OnDisable()
     {
+        // Detect whether another script removes the
+        // player before the death animation finishes.
+
+        if (deathTriggered && !deathTransitionStarted)
+        {
+            Debug.LogWarning(
+                "[DeathFix V2] PlayerHealth disabled before " +
+                "its death delay finished. Elapsed: " +
+                (Time.realtimeSinceStartup - deathStartedAt)
+                    .ToString("F2") +
+                "s. Check other death scripts or scene loaders.",
+                this);
+        }
+
         if (flashRoutine != null)
         {
             StopCoroutine(flashRoutine);
@@ -547,9 +547,7 @@ public class PlayerHealth : MonoBehaviour
         RestoreDamageFlash();
     }
 
-    // --------------------------------------------------
     // OUT OF BOUNDS
-    // --------------------------------------------------
 
     private void CheckOutOfBoundsY()
     {
@@ -568,9 +566,7 @@ public class PlayerHealth : MonoBehaviour
         StartCoroutine(HandleOutOfBounds());
     }
 
-    // --------------------------------------------------
     // RESPAWN AFTER FALLING
-    // --------------------------------------------------
 
     private IEnumerator HandleOutOfBounds()
     {
@@ -579,12 +575,14 @@ public class PlayerHealth : MonoBehaviour
         suppressFallDamage = true;
 
         // Fall damage ignores roll invulnerability.
+
         ApplyDamage(fallDamage, true);
 
         if (IsDead)
         {
             suppressFallDamage = false;
             outOfBoundsCooldown = false;
+
             yield break;
         }
 
@@ -614,7 +612,6 @@ public class PlayerHealth : MonoBehaviour
         transform.position =
             destination + Vector3.up * 1f;
 
-        // Reset gravity on HeroController.
         if (heroController != null)
             heroController.ResetVerticalVelocity();
 
@@ -629,27 +626,77 @@ public class PlayerHealth : MonoBehaviour
         outOfBoundsCooldown = false;
     }
 
-    // --------------------------------------------------
     // DEATH
-    // --------------------------------------------------
 
     private void HandleDeath()
     {
+        // Prevent death from triggering multiple times.
+
         if (deathTriggered)
             return;
 
         deathTriggered = true;
 
-        // Tell HeroController to play death animation.
+        deathStartedAt = Time.realtimeSinceStartup;
+
+        Debug.Log(
+            "[DeathFix V2] HP reached zero. Waiting " +
+            deathScreenDelay +
+            " seconds before GameOver. Player: " +
+            gameObject.name,
+            this);
+
+        // Tell HeroController to play the death animation.
+
         Died?.Invoke();
+
+        // Wait before opening GameOver.
 
         StartCoroutine(ShowDeathScreenAfterDelay());
     }
 
     private IEnumerator ShowDeathScreenAfterDelay()
     {
+        // Real-time delay works even when gameplay pauses.
+
         yield return new WaitForSecondsRealtime(
-            deathScreenDelay);
+            Mathf.Max(0f, deathScreenDelay));
+
+        deathTransitionStarted = true;
+
+        Debug.Log(
+            "[DeathFix V2] Delay finished after " +
+            (Time.realtimeSinceStartup - deathStartedAt)
+                .ToString("F2") +
+            "s. Opening death screen now.",
+            this);
+
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
+
+        // Load the GameOver scene only AFTER the delay.
+
+        if (!string.IsNullOrWhiteSpace(gameOverScene))
+        {
+            if (Application.CanStreamedLevelBeLoaded(
+                gameOverScene))
+            {
+                Time.timeScale = 1f;
+
+                SceneManager.LoadScene(gameOverScene);
+
+                yield break;
+            }
+
+            Debug.LogWarning(
+                "PlayerHealth: GameOver scene '" +
+                gameOverScene +
+                "' is not in the build scene list. " +
+                "Trying the existing DeathUIManager instead.",
+                this);
+        }
+
+        // Alternative: display the existing death UI.
 
         FindDeathUIManager();
 
@@ -661,14 +708,13 @@ public class PlayerHealth : MonoBehaviour
         {
             Debug.LogWarning(
                 "PlayerHealth: DeathUIManager not found. " +
-                "Assign your DeathUIManager in the Inspector.",
+                "Assign it or add the GameOver scene " +
+                "to the build scene list.",
                 this);
         }
     }
 
-    // --------------------------------------------------
     // RESTART BUTTON
-    // --------------------------------------------------
 
     public void RestartGameButton()
     {
@@ -678,9 +724,7 @@ public class PlayerHealth : MonoBehaviour
             SceneManager.GetActiveScene().name);
     }
 
-    // --------------------------------------------------
     // TITLE SCREEN BUTTON
-    // --------------------------------------------------
 
     public void TitleScreenButton()
     {
