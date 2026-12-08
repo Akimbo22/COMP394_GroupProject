@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using System.Collections.Generic;
 using System.Linq;
 using UnityEditor;
@@ -94,3 +95,4 @@ public static class ImpAnimationDiagnostics
         public static void Close(Scene scene) => UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);
     }
 }
+#endif
