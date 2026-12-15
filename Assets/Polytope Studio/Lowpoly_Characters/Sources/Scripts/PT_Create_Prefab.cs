@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using System.Linq;
@@ -113,9 +113,6 @@ namespace Polytope
         [SerializeField] private MaterialType material;
         [SerializeField] private bool loaded;
         [SerializeField] private bool tooglehelmet;
-        [SerializeField] private int setIndex;
-        [SerializeField] private string prefabName;
-        [SerializeField] private string lastSetName;
 
         // Shader
 
@@ -160,3 +157,4 @@ namespace Polytope
         [SerializeField] private bool duplicateMaterial;
     }
 }
+

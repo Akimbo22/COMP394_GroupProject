@@ -1,4 +1,3 @@
-
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -26,6 +25,12 @@ public class PlayerHealth : MonoBehaviour
 
     [Tooltip("Hide the entire health slider at zero HP.")]
     [SerializeField] private bool hideHealthBarAtZero = true;
+
+    [Tooltip("Optional: restrict automatic HUD lookup to this gameplay Canvas or panel.")]
+    [SerializeField] private Transform healthUIRoot;
+
+    [Tooltip("Look for a uniquely named player health Slider if the reference is missing.")]
+    [SerializeField] private bool autoBindHealthUI = true;
 
     [Header("Health Bar Colors")]
     [SerializeField]
@@ -96,6 +101,10 @@ public class PlayerHealth : MonoBehaviour
     private bool deathTransitionStarted = false;
 
     private float deathStartedAt;
+    private float nextHealthUIRetry;
+    private bool warnedHealthSlider;
+    private bool warnedHealthFill;
+    private Slider configuredHealthBar;
 
     // SHADER PROPERTIES
 
@@ -141,8 +150,6 @@ public class PlayerHealth : MonoBehaviour
 
         FindDeathUIManager();
 
-        SetupHealthBar();
-
         SetupDamageFlash();
 
         UpdateHealthUI();
@@ -168,6 +175,15 @@ public class PlayerHealth : MonoBehaviour
 
     private void Update()
     {
+        // Retry only while a live player's HUD is missing (e.g. after scene loading).
+        if (!IsDead && autoBindHealthUI &&
+            (healthBar == null || healthFillImage == null) &&
+            Time.unscaledTime >= nextHealthUIRetry)
+        {
+            nextHealthUIRetry = Time.unscaledTime + 1f;
+            UpdateHealthUI();
+        }
+
         if (IsDead)
             return;
 
@@ -201,67 +217,175 @@ public class PlayerHealth : MonoBehaviour
                 FindObjectsInactive.Include);
     }
 
-    // HEALTH BAR INITIALIZATION
+    // HEALTH BAR INITIALIZATION / BINDING
+
+    private static string HUDName(string value)
+    {
+        return value.Replace(" ", "").Replace("_", "")
+            .Replace("-", "").ToLowerInvariant();
+    }
+
+    private static bool IsHealthSliderName(string value)
+    {
+        string n = HUDName(value);
+        return n == "healthbar" || n == "healthslider" ||
+               n == "playerhealthbar" || n == "playerhealthslider" ||
+               n == "hpbar" || n == "hpslider";
+    }
+
+    private bool InHUDScope(Component item)
+    {
+        if (item == null) return false;
+        if (healthUIRoot != null)
+            return item.transform == healthUIRoot ||
+                   item.transform.IsChildOf(healthUIRoot);
+        return item.gameObject.scene == SceneManager.GetActiveScene();
+    }
+
+    private Slider FindHealthSlider()
+    {
+        Slider[] sliders = healthUIRoot != null
+            ? healthUIRoot.GetComponentsInChildren<Slider>(true)
+            : FindObjectsByType<Slider>(FindObjectsInactive.Include);
+
+        Slider match = null;
+        foreach (Slider candidate in sliders)
+        {
+            if (!InHUDScope(candidate) ||
+                !IsHealthSliderName(candidate.gameObject.name))
+                continue;
+            // Never silently choose between multiple health bars.
+            if (match != null) return null;
+            match = candidate;
+        }
+        return match;
+    }
+
+    private bool ValidFill(Image candidate)
+    {
+        if (candidate == null || healthBar == null) return false;
+        if (candidate.transform == healthBar.transform ||
+            !candidate.transform.IsChildOf(healthBar.transform)) return false;
+        string n = HUDName(candidate.gameObject.name);
+        return !n.Contains("background") && !n.Contains("handle") &&
+               !n.Contains("border") && !n.Contains("frame") && n != "fillarea";
+    }
+
+    private Image FindNamedFill()
+    {
+        Image match = null;
+        foreach (Image image in healthBar.GetComponentsInChildren<Image>(true))
+        {
+            if (!ValidFill(image)) continue;
+            string n = HUDName(image.gameObject.name);
+            if (n != "fill" && n != "healthfill" && n != "healthbarfill" &&
+                n != "hpfill" && n != "fillimage") continue;
+            if (match != null) return null;
+            match = image;
+        }
+        return match;
+    }
 
     private void SetupHealthBar()
     {
-        if (healthBar == null)
-            return;
-
-        if (healthBar.fillRect != null)
+        if (healthBar == null && autoBindHealthUI)
         {
-            Image fill =
-                healthBar.fillRect.GetComponent<Image>();
-
-            if (fill != null)
-                healthFillImage = fill;
+            // An explicitly assigned Fill can identify its parent Slider.
+            if (healthFillImage != null)
+                healthBar = healthFillImage.GetComponentInParent<Slider>(true);
+            if (healthBar == null) healthBar = FindHealthSlider();
         }
 
-        healthBar.minValue = 0f;
-        healthBar.maxValue = maxHealth;
-        healthBar.wholeNumbers = true;
-        healthBar.interactable = false;
+        if (healthBar == null)
+        {
+            if (!warnedHealthSlider)
+            {
+                warnedHealthSlider = true;
+                Debug.LogWarning("[Health UI] No unique health Slider found. " +
+                    "Assign the actual gameplay Slider to Health Bar in PlayerHealth.", this);
+            }
+            return;
+        }
+        warnedHealthSlider = false;
 
-        healthBar.transition =
-            Selectable.Transition.None;
+        if (configuredHealthBar != healthBar)
+        {
+            healthBar.minValue = 0f;
+            healthBar.maxValue = maxHealth;
+            healthBar.wholeNumbers = true;
+            healthBar.interactable = false;
+            healthBar.transition = Selectable.Transition.None;
+            configuredHealthBar = healthBar;
+        }
+
+        // Respect a valid existing Slider Fill; repair a missing or clearly
+        // miswired Fill Rect using a unique named or explicitly assigned image.
+        Image named = FindNamedFill();
+        Image assigned = ValidFill(healthFillImage) ? healthFillImage : null;
+        Image sliderFill = healthBar.fillRect != null
+            ? healthBar.fillRect.GetComponent<Image>() : null;
+        Image resolved = ValidFill(sliderFill) ? sliderFill :
+            (named != null ? named : assigned);
+
+        if (!ValidFill(resolved))
+        {
+            healthFillImage = null;
+            if (!warnedHealthFill)
+            {
+                warnedHealthFill = true;
+                Debug.LogWarning("[Health UI] Slider '" + healthBar.name +
+                    "' has no usable Fill image. Assign its Fill child to both " +
+                    "Slider > Fill Rect and PlayerHealth > Health Fill Image. " +
+                    "Do not assign Background or Fill Area.", healthBar);
+            }
+            return;
+        }
+
+        warnedHealthFill = false;
+        healthFillImage = resolved;
+        if (healthBar.fillRect != resolved.rectTransform)
+            healthBar.fillRect = resolved.rectTransform;
     }
 
     // UPDATE HEALTH UI
 
     public void UpdateHealthUI()
     {
+        SetupHealthBar();
+
         if (healthBar != null)
         {
+            if (hideHealthBarAtZero)
+                healthBar.gameObject.SetActive(currentHealth > 0);
             healthBar.minValue = 0f;
             healthBar.maxValue = maxHealth;
-            healthBar.value = currentHealth;
+            healthBar.SetValueWithoutNotify(currentHealth);
         }
 
         if (healthText != null)
+            healthText.text = currentHealth + " / " + maxHealth;
+
+        if (healthFillImage != null && ValidFill(healthFillImage))
         {
-            healthText.text =
-                currentHealth + " / " + maxHealth;
+            float percentage = Mathf.Clamp01(currentHealth / (float)maxHealth);
+            healthFillImage.color = Color.Lerp(lowHealthColor, fullHealthColor, percentage);
+            healthFillImage.enabled = currentHealth > 0;
+            // Slider normally handles this itself; this also supports Filled sprites.
+            if (healthFillImage.type == Image.Type.Filled)
+                healthFillImage.fillAmount = percentage;
         }
+    }
 
-        if (healthFillImage != null)
-        {
-            float percentage =
-                currentHealth / (float)maxHealth;
-
-            healthFillImage.color = Color.Lerp(
-                lowHealthColor,
-                fullHealthColor,
-                percentage);
-
-            healthFillImage.enabled =
-                currentHealth > 0;
-        }
-
-        if (healthBar != null && hideHealthBarAtZero)
-        {
-            healthBar.gameObject.SetActive(
-                currentHealth > 0);
-        }
+    [ContextMenu("Health UI/Refresh and Diagnose (Play Mode)")]
+    private void DiagnoseHealthUI()
+    {
+        if (!Application.isPlaying) return;
+        UpdateHealthUI();
+        Debug.Log("[Health UI] HP: " + currentHealth + "/" + maxHealth +
+            "; Slider: " + (healthBar != null ? healthBar.name : "MISSING") +
+            "; Slider value: " + (healthBar != null ? healthBar.value.ToString() : "N/A") +
+            "; Fill: " + (healthFillImage != null ? healthFillImage.name : "MISSING") +
+            "; Fill color: " + (healthFillImage != null ? healthFillImage.color.ToString() : "N/A"), this);
     }
 
     // TAKE DAMAGE

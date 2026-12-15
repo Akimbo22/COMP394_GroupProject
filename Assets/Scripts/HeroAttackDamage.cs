@@ -2,6 +2,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using SpiderQueenFinalBoss;
 
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
@@ -24,14 +25,10 @@ public class HeroAttackDamage : MonoBehaviour
     public float hitHeight = 1.0f;
     public float hitRadius = 1.5f;
 
-    [Tooltip("Everything is fine for initial testing.")]
     public LayerMask enemyLayers = ~0;
 
     [Header("Automatic Attack Damage")]
-    [Tooltip("Enable to detect mouse/controller attack buttons.")]
     public bool autoDetectAttackButtons = true;
-
-    [Tooltip("Disable for automatic timed hits. Enable after setting up Animation Events.")]
     public bool useAnimationEventTiming = false;
 
     [Header("Attack Timing")]
@@ -40,6 +37,9 @@ public class HeroAttackDamage : MonoBehaviour
 
     public float attack1Cooldown = 0.8f;
     public float attack2Cooldown = 1.0f;
+
+    [Header("Spider Queen Settings")]
+    public bool canDamageSpiderQueen = true;
 
     [Header("Debug")]
     public bool enableDebugKey = true;
@@ -67,8 +67,7 @@ public class HeroAttackDamage : MonoBehaviour
         else
         {
             Debug.LogError(
-                "HeroAttackDamage: HeroController not found! " +
-                "Assign the Player in the Inspector.",
+                "HeroAttackDamage: HeroController not found!",
                 this);
         }
     }
@@ -81,7 +80,6 @@ public class HeroAttackDamage : MonoBehaviour
         if (heroController.IsDead)
             return;
 
-        // DEBUG: J deals Attack1 damage.
         if (enableDebugKey && DebugAttackPressed())
         {
             DealDamage(attack1Damage);
@@ -97,7 +95,6 @@ public class HeroAttackDamage : MonoBehaviour
         if (Time.time < nextAttackTime)
             return;
 
-        // Match the existing HeroController attack controls.
         if (playerCharacterController != null &&
             !playerCharacterController.isGrounded)
         {
@@ -121,7 +118,7 @@ public class HeroAttackDamage : MonoBehaviour
     }
 
     // --------------------------------------------------
-    // START AN ATTACK
+    // START ATTACK
     // --------------------------------------------------
 
     private void BeginAttack(
@@ -143,8 +140,6 @@ public class HeroAttackDamage : MonoBehaviour
                 this);
         }
 
-        // Until Animation Events are configured,
-        // apply damage after the attack's windup.
         if (!useAnimationEventTiming)
         {
             StartCoroutine(
@@ -163,7 +158,7 @@ public class HeroAttackDamage : MonoBehaviour
     }
 
     // --------------------------------------------------
-    // OPTIONAL ANIMATION EVENTS
+    // ANIMATION EVENTS
     // --------------------------------------------------
 
     public void Attack1Hit()
@@ -176,7 +171,6 @@ public class HeroAttackDamage : MonoBehaviour
         TryApplyAttackHit(2);
     }
 
-    // Prevent duplicate hits from one attack.
     private void TryApplyAttackHit(int attackType)
     {
         if (heroController == null)
@@ -203,18 +197,23 @@ public class HeroAttackDamage : MonoBehaviour
     }
 
     // --------------------------------------------------
-    // DETECT ENEMIES AND APPLY DAMAGE
+    // DETECT ENEMIES AND BOSSES
     // --------------------------------------------------
 
     private void DealDamage(int damage)
     {
-        if (heroController == null || heroController.IsDead)
+        if (heroController == null ||
+            heroController.IsDead ||
+            damage <= 0)
+        {
             return;
+        }
 
         Transform playerRoot = heroController.transform;
 
-        Vector3 hitCenter =
-            GetHitCenter(playerRoot);
+        Vector3 hitCenter = GetHitCenter(playerRoot);
+
+        Physics.SyncTransforms();
 
         Collider[] hits = Physics.OverlapSphere(
             hitCenter,
@@ -225,37 +224,102 @@ public class HeroAttackDamage : MonoBehaviour
         HashSet<EnemyController> damagedEnemies =
             new HashSet<EnemyController>();
 
+        HashSet<SpiderQueenBoss> damagedBosses =
+            new HashSet<SpiderQueenBoss>();
+
+        var damagedTrolls = new HashSet<TrollBossEncounter.TrollBoss>();
         int enemiesHit = 0;
 
         foreach (Collider hit in hits)
         {
+            if (hit == null)
+                continue;
+
+            // Ignore the player's own colliders.
+            if (hit.transform.IsChildOf(playerRoot))
+                continue;
+
+            // ------------------------------------------
+            // SPIDER QUEEN FINAL BOSS
+            // ------------------------------------------
+
+            // TROLL BOSS INTEGRATION V1
+            var troll = hit.GetComponentInParent<TrollBossEncounter.TrollBoss>();
+            if (troll != null)
+            {
+                if (troll.IsDead || !IsInFront(playerRoot, hit.ClosestPoint(hitCenter))) continue;
+                if (!damagedTrolls.Add(troll)) continue;
+                int before = troll.CurrentHealth;
+                troll.TakeDamage(damage);
+                enemiesHit++;
+                if (showDebugMessages) Debug.Log("TROLL BOSS HIT! Damage: " + (before - troll.CurrentHealth) + " | Remaining HP: " + troll.CurrentHealth, troll);
+                continue;
+            }
+
+            SpiderQueenBoss queen =
+                hit.GetComponentInParent<SpiderQueenBoss>();
+
+            if (queen != null)
+            {
+                if (!canDamageSpiderQueen || queen.IsDead)
+                    continue;
+
+                // Use the closest collider point instead
+                // of the center of this large boss.
+                Vector3 closestPoint =
+                    hit.ClosestPoint(hitCenter);
+
+                if (!IsInFront(playerRoot, closestPoint))
+                    continue;
+
+                // Prevent multiple hits from one swing.
+                if (!damagedBosses.Add(queen))
+                    continue;
+
+                var previousHealth = queen.CurrentHealth;
+
+                queen.TakeDamage(damage);
+
+                var appliedDamage =
+                    previousHealth - queen.CurrentHealth;
+
+                enemiesHit++;
+
+                if (showDebugMessages)
+                {
+                    Debug.Log(
+                        "SPIDER QUEEN HIT! Damage: " +
+                        appliedDamage +
+                        " | Remaining HP: " +
+                        queen.CurrentHealth,
+                        queen);
+                }
+
+                continue;
+            }
+
+            // ------------------------------------------
+            // NORMAL ENEMIES
+            // ------------------------------------------
+
             EnemyController enemy =
                 hit.GetComponentInParent<EnemyController>();
 
             if (enemy == null || enemy.IsDead)
                 continue;
 
+            if (!IsInFront(
+                playerRoot,
+                enemy.transform.position))
+            {
+                continue;
+            }
+
             if (!damagedEnemies.Add(enemy))
                 continue;
 
-            // Keep attacks in front of the player.
-            Vector3 toEnemy =
-                enemy.transform.position -
-                playerRoot.position;
-
-            toEnemy.y = 0f;
-
-            if (toEnemy.sqrMagnitude > 0.001f)
-            {
-                float facing = Vector3.Dot(
-                    playerRoot.forward,
-                    toEnemy.normalized);
-
-                if (facing < 0f)
-                    continue;
-            }
-
             enemy.TakeDamage(damage);
+
             enemiesHit++;
 
             if (showDebugMessages)
@@ -272,10 +336,35 @@ public class HeroAttackDamage : MonoBehaviour
         {
             Debug.Log(
                 "HeroAttackDamage: Attack missed. " +
-                "Check range, facing, enemy collider " +
-                "and EnemyController component.",
+                "Overlapping colliders: " + hits.Length +
+                ". Check attack range, facing, layers " +
+                "and enemy hitboxes.",
                 this);
         }
+    }
+
+    // --------------------------------------------------
+    // FACING CHECK
+    // --------------------------------------------------
+
+    private bool IsInFront(
+        Transform playerRoot,
+        Vector3 targetPosition)
+    {
+        Vector3 direction =
+            targetPosition - playerRoot.position;
+
+        direction.y = 0f;
+
+        if (direction.sqrMagnitude < 0.001f)
+            return true;
+
+        Vector3 forward = playerRoot.forward;
+        forward.y = 0f;
+
+        return Vector3.Dot(
+            forward.normalized,
+            direction.normalized) >= 0f;
     }
 
     // --------------------------------------------------
@@ -292,7 +381,6 @@ public class HeroAttackDamage : MonoBehaviour
                playerRoot.forward * forwardOffset;
     }
 
-    // Show the hit sphere in Scene view.
     private void OnDrawGizmosSelected()
     {
         Transform root =
